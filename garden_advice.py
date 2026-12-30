@@ -1,22 +1,24 @@
 """Give gardening advice based on the season and plant type."""
 
+SEASON_ADVICE = {
+    "summer": "Water your plants regularly and provide some shade.",
+    "winter": "Protect your plants from frost with covers.",
+}
+
+PLANT_ADVICE = {
+    "flower": "Use fertiliser to encourage blooms.",
+    "vegetable": "Keep an eye out for pests!",
+}
+
 
 def get_season_advice(season):
     """Return advice for the given season."""
-    if season == "summer":
-        return "Water your plants regularly and provide some shade."
-    if season == "winter":
-        return "Protect your plants from frost with covers."
-    return "No advice for this season."
+    return SEASON_ADVICE.get(season, "No advice for this season.")
 
 
 def get_plant_advice(plant_type):
     """Return advice for the given type of plant."""
-    if plant_type == "flower":
-        return "Use fertiliser to encourage blooms."
-    if plant_type == "vegetable":
-        return "Keep an eye out for pests!"
-    return "No advice for this type of plant."
+    return PLANT_ADVICE.get(plant_type, "No advice for this type of plant.")
 
 
 def main():
