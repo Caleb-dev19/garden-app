@@ -1,10 +1,11 @@
 """Give gardening advice based on the season and plant type."""
 
 SEASON_ADVICE = {
+    "spring": "Start sowing seeds and prepare your soil with compost.",
     "summer": "Water your plants regularly and provide some shade.",
+    "autumn": "Clear fallen leaves and add mulch around your plants.",
     "winter": "Protect your plants from frost with covers.",
 }
-
 PLANT_ADVICE = {
     "flower": "Use fertiliser to encourage blooms.",
     "vegetable": "Keep an eye out for pests!",
